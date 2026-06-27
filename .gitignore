@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Experiment checkpoints and temp
+experiment_data/temp/
+
+# Generated figures (reproducible from data)
+figures/*.eps
+figures/*.pdf
+figures/*.png
+src/figures/
+
+# Training results
+src/results/
